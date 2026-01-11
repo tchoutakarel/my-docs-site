@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docs & Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="theme-switch-wrapper">
+            <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+        </div>
+
+        <h2>Project Alpha</h2>
+        <ul>
+            <li><a href="#intro">Introduction</a></li>
+            <li><a href="#tasks">Project Tasks</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="intro">
+            <h1>Documentation</h1>
+            <p>Welcome! Use the task manager below to track your progress. Your data is saved locally.</p>
+        </section>
+
+        <section id="tasks">
+            <h2>Task Manager</h2>
+            <div class="todo-card">
+                <div class="input-group">
+                    <input type="text" id="taskInput" placeholder="Add a new milestone...">
+                    <button onclick="addTask()">Add Task</button>
+                </div>
+                <ul id="taskList"></ul>
+                <button class="clear-btn" onclick="clearAllTasks()">Clear All</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
